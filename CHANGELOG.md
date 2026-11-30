@@ -1,5 +1,11 @@
 # Changelog
 
+## [4.2.1](https://github.com/cloudpunks/actions-runner/compare/v4.2.0...v4.2.1) (2026-11-30)
+
+### Dependencies
+
+* **patch:** update dependency docker/compose to v5.8.1 ([#102](https://github.com/cloudpunks/actions-runner/issues/102)) ([bf6b5c3](https://github.com/cloudpunks/actions-runner/commit/bf6b5c329a533d7039092c8e81b6dc27c04986b4))
+
 ## [4.2.0](https://github.com/cloudpunks/actions-runner/compare/v4.1.0...v4.2.0) (2026-11-23)
 
 ### Dependencies
