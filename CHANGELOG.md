@@ -1,5 +1,11 @@
 # Changelog
 
+## [4.3.1](https://github.com/cloudpunks/actions-runner/compare/v4.3.0...v4.3.1) (2026-12-21)
+
+### Dependencies
+
+* **patch:** update ghcr.io/actions/actions-runner docker tag to v2.339.1 ([#104](https://github.com/cloudpunks/actions-runner/issues/104)) ([e7b116b](https://github.com/cloudpunks/actions-runner/commit/e7b116b0843c8f3131dd2952bf7c93e5a59cce2c))
+
 ## [4.3.0](https://github.com/cloudpunks/actions-runner/compare/v4.2.1...v4.3.0) (2026-12-14)
 
 * automated release update [skip ci] ([6d00ce5](https://github.com/cloudpunks/actions-runner/commit/6d00ce561dbcc30707f0aa085ca7be8ddc612021))
